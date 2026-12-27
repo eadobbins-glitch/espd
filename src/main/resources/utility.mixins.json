@@ -1,0 +1,3 @@
+{"required":true,"package":"util.mixin","compatibilityLevel":"JAVA_25",
+ "client":["BlockMixin","ModelRendererMixin","VisGraphMixin","LightmapMixin","CameraMixin","EntityMixin","InputMixin"],
+ "injectors":{"defaultRequire":1}}
